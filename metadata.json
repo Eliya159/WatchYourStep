@@ -1,0 +1,8 @@
+{
+  "name": "School Safety Trip",
+  "description": "משחק תלת-מימד חינוכי ומהנה בנושא זהירות בדרכים לתלמידי כיתות א׳-ו׳ עם שלוש רמות קושי, משימות בטיחות בזמן אמת וממשק מלא בעברית מנוקדת.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
